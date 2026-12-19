@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "hwmines",
+  "version": "${version}",
+  "name": "HolyWorld Mines HUD",
+  "description": "Неблокирующее HUD-меню с активными и ближайшими шахтами HolyWorld (работает в движении).",
+  "authors": [
+    "Custom Build"
+  ],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.hwmines.HwMinesClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
